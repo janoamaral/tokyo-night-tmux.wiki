@@ -1,1 +1,1 @@
-# Date and time
+# Configuration
