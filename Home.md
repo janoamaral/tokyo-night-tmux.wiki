@@ -13,10 +13,24 @@ A clean, dark Tmux theme that celebrates the lights of Downtown [Tokyo at night.
 
 You can install using any method below:
 
-#### Install with TPM
+### With TPM
 
 Add this line to your `tmux.conf`:
 
 ```tmux
 set -g @plugin "janoamaral/tokyo-night-tmux"
+```
+
+### Manually
+
+Clone this repo
+
+```bash
+git clone https://github.com/janoamaral/tokyo-night-tmux.git /home/your_user/somewhere/tokyo-night-tmux
+```
+
+Add this line to your `tmux.conf`:
+
+```tmux
+run-shell "/home/your_user/somewhere/tokyo-night-tmux/tokyo-night.tmux
 ```
