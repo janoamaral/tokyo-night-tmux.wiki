@@ -48,6 +48,6 @@ run-shell "/home/your_user/somewhere/tokyo-night-tmux/tokyo-night.tmux
 
 Reload tmux and you're done
 
-### Demo
+## Demo
 
 https://github.com/janoamaral/tokyo-night-tmux/assets/10008708/59ecd814-bc2b-47f2-82b1-ffdbfbc54fbf
