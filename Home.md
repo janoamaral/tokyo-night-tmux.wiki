@@ -9,6 +9,14 @@ A clean, dark Tmux theme that celebrates the lights of Downtown [Tokyo at night.
 - Experimental: branch that I use daily. It can be unstable and can be changed anytime.
 - Legacy: old unmaintained tokyo-night-tmux version.
 
+## Dependencies
+
+- A patched font with Nerd Font. Ensure your terminal is set to use one before installing this theme. Any patched font will do. See
+[`nerdfonts.com`](https://www.nerdfonts.com/) for more informations.
+- git
+- bc
+- playerctl / nowplaying-cli
+
 ## Installation
 
 You can install using any method below:
@@ -20,6 +28,7 @@ Add this line to your `tmux.conf`:
 ```tmux
 set -g @plugin "janoamaral/tokyo-night-tmux"
 ```
+Install as any [other plugin](https://github.com/tmux-plugins/tpm?tab=readme-ov-file#installing-plugins)
 
 ### Manually
 
@@ -34,3 +43,5 @@ Add this line to your `tmux.conf`:
 ```tmux
 run-shell "/home/your_user/somewhere/tokyo-night-tmux/tokyo-night.tmux
 ```
+
+Reload tmux and you're done
