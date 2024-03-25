@@ -13,10 +13,10 @@ A clean, dark Tmux theme that celebrates the lights of Downtown [Tokyo at night.
 
 - A patched font with **Nerd Font**. Ensure your terminal is set to use one before installing this theme. Any patched font will do. See
 [`nerdfonts.com`](https://www.nerdfonts.com/) for more informations.
-- For some styles, support for Unicode 13 (see issue [#36](https://github.com/janoamaral/tokyo-night-tmux/issues/36))
+- For some styles, support for **Unicode 13** (see issue [#36](https://github.com/janoamaral/tokyo-night-tmux/issues/36))
 - [Git](https://git-scm.com)
 - [GitHub-cli](https://cli.github.com) / [Gitlab-cli](https://gitlab.com/gitlab-org/cli) (see [git-widget](https://github.com/janoamaral/tokyo-night-tmux/wiki/Git-widget))
-- [`GNU bc`](https://www.gnu.org/software/bc/) for precise mathematical calculation (see [netspeed-widget](https://github.com/janoamaral/tokyo-night-tmux/wiki/Netspeed-widget).
+- [GNU bc](https://www.gnu.org/software/bc/) for precise mathematical calculation (see [netspeed-widget](https://github.com/janoamaral/tokyo-night-tmux/wiki/Netspeed-widget))
 - playerctl / nowplaying-cli (see [NowPlaying-widget](https://github.com/janoamaral/tokyo-night-tmux/wiki/Now-playing-widget)
 
 ## Installation
