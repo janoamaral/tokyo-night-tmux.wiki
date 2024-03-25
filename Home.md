@@ -51,14 +51,3 @@ Reload tmux and you're done
 ### Demo
 
 https://github.com/janoamaral/tokyo-night-tmux/assets/10008708/59ecd814-bc2b-47f2-82b1-ffdbfbc54fbf
-
-### Snapshots
-
-- Terminal: Kitty with [Tokyo Night Kitty Theme](https://github.com/davidmathers/tokyo-night-kitty-theme)
-- Font: [SFMono Nerd Font Ligaturized](https://github.com/shaunsingh/SFMono-Nerd-Font-Ligaturized)
-
-![Snap 5](snaps/logico.png)
-
-Legacy tokyonight
-
-![Snap 4](snaps/l01.png)
