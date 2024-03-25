@@ -1,1 +1,1 @@
-# Git widget
+## Configuration
