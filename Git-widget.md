@@ -30,3 +30,10 @@ flowchart TD
 - [GNU BC](https://www.gnu.org/software/bc/)
 
 ## Configuration
+
+This widget is enabled by default. To change the visibility add this to your `.tmux.conf` file
+
+```
+set -g @tokyo-night-tmux_show_git 0 # use 0 to disable
+set -g @tokyo-night-tmux_show_git 1 # or use 1 to enable
+```
