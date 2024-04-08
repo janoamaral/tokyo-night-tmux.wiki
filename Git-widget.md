@@ -2,7 +2,7 @@
 
 ![image](https://github.com/janoamaral/tokyo-night-tmux/assets/10008708/59330342-2d92-4b4c-9622-6a1c3c4a3b8a)
 
-Introducing a feature-rich Git status plugin that provides:
+Introducing a feature-rich Git status widget that provides:
 
 - The **name of the current branch**.
 - Comprehensive **branch status**, including changes, additions, deletions, and untracked files.
