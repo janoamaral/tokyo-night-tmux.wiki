@@ -13,7 +13,7 @@ set -g @tokyo-night-tmux_show_datetime 1 # or use 1 to enable
 
 ### Format
 
-#### Date format:
+#### Date
 
 ```
 set -g @tokyo-night-tmux_date_format <format>
@@ -31,20 +31,19 @@ set -g @tokyo-night-tmux_date_format YMD # Shows 2024-01-31 < 21:25
 ```
 
 
-#### Time format:
+#### Time
 
 ```
-set -g @tokyo-night-tmux_date_format <format>
+set -g @tokyo-night-tmux_time_format <format>
 ```
 Formats
 
-- `YMD`: (Year Month Day), 2024-01-31
-- `MDY`: (Month Day Year), 01-31-2024
-- `DMY`: (Day Month Year), 31-01-2024
+- `24H`: The 24-hour format is used to represent time in a way that begins at midnight (00:00) and ends at 23:59
+- `12H`: AM/PM format is used to indicate time in a 12-hour clock system.
 
 Example:
 
 ```
-set -g @tokyo-night-tmux_date_format YMD # Shows 2024-01-31 < 21:25
+set -g @tokyo-night-tmux_time_format 12H # Shows 2024-01-31 < 11:31
 ```
 
