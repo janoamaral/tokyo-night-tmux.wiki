@@ -1,8 +1,8 @@
 ## About
 
-A simple date/time widget.
-
 ![image](https://github.com/janoamaral/tokyo-night-tmux/assets/10008708/96c21c53-d14e-47a9-b672-117936255971)
+
+A simple date/time widget.
 
 ## Configuration
 
