@@ -27,6 +27,6 @@ Formats
 Example:
 
 ```
-set -g @tokyo-night-tmux_date_format YMD # It shows 2024-01-31 < 21:25
+set -g @tokyo-night-tmux_date_format YMD # Shows 2024-01-31 < 21:25
 ```
 
