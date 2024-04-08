@@ -24,4 +24,9 @@ flowchart TD
     J -->|NO| K[Clean icon]
 ``` 
 
+## Requirements
+
+- [Git](https://git-scm.com/)
+- [GNU BC](https://www.gnu.org/software/bc/)
+
 ## Configuration
