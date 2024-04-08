@@ -11,9 +11,27 @@ set -g @tokyo-night-tmux_show_datetime 0 # use 0 to disable
 set -g @tokyo-night-tmux_show_datetime 1 # or use 1 to enable
 ```
 
-### Date and time format
+### Format
 
-Set date format:
+#### Date format:
+
+```
+set -g @tokyo-night-tmux_date_format <format>
+```
+Formats
+
+- `YMD`: (Year Month Day), 2024-01-31
+- `MDY`: (Month Day Year), 01-31-2024
+- `DMY`: (Day Month Year), 31-01-2024
+
+Example:
+
+```
+set -g @tokyo-night-tmux_date_format YMD # Shows 2024-01-31 < 21:25
+```
+
+
+#### Time format:
 
 ```
 set -g @tokyo-night-tmux_date_format <format>
