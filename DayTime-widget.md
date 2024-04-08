@@ -2,6 +2,8 @@
 
 A simple date/time widget.
 
+![image](https://github.com/janoamaral/tokyo-night-tmux/assets/10008708/96c21c53-d14e-47a9-b672-117936255971)
+
 ## Configuration
 
 This widget is enabled by default. To change the visibility add this to your `.tmux.conf` file
