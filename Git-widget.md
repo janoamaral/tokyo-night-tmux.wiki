@@ -1,12 +1,14 @@
 ## About
 
-A git status plugin with handy features:
+![image](https://github.com/janoamaral/tokyo-night-tmux/assets/10008708/59330342-2d92-4b4c-9622-6a1c3c4a3b8a)
 
-- Branch name
-- Branch status: changes, additions, deletions and untracked files
-- Repo status indicator: dirty, needs pull, needs push or synced.
+Introducing a feature-rich Git status plugin that provides:
 
-With all this information directly available minimize the change that you forget to pull or push changes from remote, very useful if you use various computers. This is the logic of every indicator
+- The **name of the current branch**.
+- Comprehensive **branch status**, including changes, additions, deletions, and untracked files.
+- A **repository status indicator** that shows whether the repository is dirty, requires a pull, needs a push, or is fully synced.
+
+This plugin offers all the necessary information at a glance, significantly reducing the risk of forgetting to pull or push changes from the remote repository. This is particularly useful if you're working across multiple computers. The indicators are designed with a logical approach to provide a seamless user experience.
 
 ```mermaid
 flowchart TD
@@ -17,12 +19,9 @@ flowchart TD
     E -->|YES| F[Push icon]
     E -->|NO| G{Has to fetch? <5min>}
     G -->|YES| J{Has to pull?}
-    G -->|NO| I[End]
+    G -->|NO| I[Clean icon]
     J -->|YES| H[Pull icon]
     J -->|NO| K[Clean icon]
 ``` 
-
-![image](https://github.com/janoamaral/tokyo-night-tmux/assets/10008708/59330342-2d92-4b4c-9622-6a1c3c4a3b8a)
-
 
 ## Configuration
