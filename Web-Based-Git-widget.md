@@ -17,7 +17,7 @@ The ideal companion for the modern developer! Get stats from GitHub or GitLab as
 
 - [jq](https://jqlang.github.io/jq/)
 - [github-cli](https://cli.github.com/) for GitHub
-- [gitlab-cli](https://gitlab.com/gitlab-org/cli)
+- [gitlab-cli](https://gitlab.com/gitlab-org/cli) for Gitlab
 - [GNU BC](https://www.gnu.org/software/bc/)
 
 ## Configuration
