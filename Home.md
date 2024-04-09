@@ -20,7 +20,7 @@ A clean, dark Tmux theme that celebrates the lights of Downtown [Tokyo at night.
 - [Git](https://git-scm.com)
 - [GitHub-cli](https://cli.github.com) / [Gitlab-cli](https://gitlab.com/gitlab-org/cli) (see [Web based Git widget](https://github.com/janoamaral/tokyo-night-tmux/wiki/Web-based-Git-widget))
 - [GNU bc](https://www.gnu.org/software/bc/) for precise mathematical calculation (see [netspeed-widget](https://github.com/janoamaral/tokyo-night-tmux/wiki/Netspeed-widget))
-- playerctl / nowplaying-cli (see [NowPlaying-widget](https://github.com/janoamaral/tokyo-night-tmux/wiki/Now-playing-widget)
+- playerctl / nowplaying-cli (see [NowPlaying-widget](https://github.com/janoamaral/tokyo-night-tmux/wiki/NowPlaying-widget)
 
 ## Installation
 
