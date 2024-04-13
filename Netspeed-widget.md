@@ -1,6 +1,6 @@
 ## About
 
-![image](https://github.com/janoamaral/tokyo-night-tmux/assets/10008708/6bb49a68-b658-4353-9331-7dd83ffc3d8f)
+![image](https://github.com/janoamaral/tokyo-night-tmux/assets/10008708/d62ec4e5-3da4-4d97-9a5f-5c9d8a09c805)
 
 View network activity directly from the status bar!
 
