@@ -51,6 +51,18 @@ run-shell "/home/your_user/somewhere/tokyo-night-tmux/tokyo-night.tmux
 
 Reload tmux and you're done
 
+## Configuration
+
+Every widget has his own configuration section. Please go to the corresponding page.
+
+To change the global theme add this line to your `tmux.conf`:
+
+```tmux
+set -g @tokyo-night-tmux_theme "night" # default night theme
+set -g @tokyo-night-tmux_theme "storm" # Storm theme
+set -g @tokyo-night-tmux_theme "day"   # Day theme
+```
+
 ## Demo
 
 https://github.com/janoamaral/tokyo-night-tmux/assets/10008708/59ecd814-bc2b-47f2-82b1-ffdbfbc54fbf
