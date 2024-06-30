@@ -38,6 +38,7 @@ tmux set @tokyo-night-tmux_zoom_id_style <style>
 **Styles**
 
 - `none`: no style, default font
+- `hide`: hide number 🆕
 - `digital`: 7 segment number (🯰...🯹) (needs [Unicode support](https://github.com/janoamaral/tokyo-night-tmux/issues/36#issuecomment-1907072080))
 - `roman`: roman numbers (󱂈...󱂐) (needs nerdfont)
 - `fsquare`: filled square (󰎡...󰎼) (needs nerdfont)
