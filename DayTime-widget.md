@@ -25,6 +25,7 @@ Formats
 - `YMD`: (Year Month Day), 2024-01-31
 - `MDY`: (Month Day Year), 01-31-2024
 - `DMY`: (Day Month Year), 31-01-2024
+- `hide`: hide date 🆕
 
 Example:
 
@@ -42,6 +43,7 @@ Formats
 
 - `24H`: The 24-hour format is used to represent time in a way that begins at midnight (00:00) and ends at 23:59
 - `12H`: AM/PM format is used to indicate time in a 12-hour clock system.
+- `hide`: hide time 🆕
 
 Example:
 
