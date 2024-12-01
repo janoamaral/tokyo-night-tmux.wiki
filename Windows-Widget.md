@@ -7,6 +7,9 @@ Enhanced Window Status Indicator for tmux
 
 **Key Features:**
 - Customizable Window Index Number Style:
+   - Choose any icon in active/inactive window.
+   - Use tidy or wide layout. 
+- Customizable Window Index Number Style:
    - Personalize the appearance of the window index number to match your preferences and theme.
    - Choose from various styles to make the window index visually appealing and easily distinguishable.
 - Pane Index Indicator:
@@ -33,6 +36,20 @@ Run these commands in your terminal:
 tmux set @tokyo-night-tmux_window_id_style <style>
 tmux set @tokyo-night-tmux_pane_id_style <style>
 tmux set @tokyo-night-tmux_zoom_id_style <style>
+```
+
+
+### Icon styles
+
+```bash
+tmux set @tokyo-night-tmux_terminal_icon 
+tmux set @tokyo-night-tmux_active_terminal_icon 
+```
+
+### Spacing
+
+```bash
+@tokyo-night-tmux_window_tidy_icons 0  # 0 extra spacing | 1 compact mode
 ```
 
 **Styles**
